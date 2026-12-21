@@ -10,6 +10,9 @@ services:
       - VPS_OUT_PATH=vps.txt
       - MOBILE_OUT_PATH=mobile.txt
       - LEGACY_LIST_PATH=list.txt
+      # Ограничение параллелизма: не забивать conntrack хоста (по умолчанию 80/128).
+      - PROBE_WORKERS=32
+      - TCP_WORKERS=48
     volumes:
       # Reuse an external xray binary; avoids +36 MB in the image.
       - ${XRAY_PATH:-./xray}:/usr/local/bin/xray:ro

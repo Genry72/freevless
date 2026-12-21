@@ -5,6 +5,10 @@ services:
     restart: unless-stopped
     env_file:
       - .env.mobile
+    environment:
+      # Ограничение параллелизма: не забивать conntrack хоста (по умолчанию 80/128).
+      - PROBE_WORKERS=32
+      - TCP_WORKERS=48
     volumes:
       - ./state:/state
       - ./vps_key:/run/secrets/vps_key:ro
