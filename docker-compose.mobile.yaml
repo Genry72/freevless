@@ -1,0 +1,15 @@
+services:
+  freevless-mobile:
+    image: freevless-mobile:latest
+    container_name: freevless-mobile
+    restart: unless-stopped
+    env_file:
+      - .env.mobile
+    volumes:
+      - ./state:/state
+      - ./vps_key:/run/secrets/vps_key:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "2m"
+        max-file: "2"

@@ -1,0 +1,8 @@
+FROM debian:bookworm-slim
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ca-certificates openssh-client \
+    && rm -rf /var/lib/apt/lists/*
+COPY xray /usr/local/bin/xray
+COPY freevless /usr/local/bin/freevless
+RUN chmod 0755 /usr/local/bin/xray /usr/local/bin/freevless
+ENTRYPOINT ["/usr/local/bin/freevless"]

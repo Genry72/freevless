@@ -1,0 +1,9 @@
+# Build and deploy artifacts (created on hosts, not committed)
+/freevless
+/ca-certificates.crt
+/.env
+/.env.mobile
+/xray
+/vps_key
+/vps_key.pub
+/state/

@@ -1,0 +1,26 @@
+services:
+  freevless:
+    image: freevless:latest
+    container_name: freevless
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - MOBILE_RESULTS_FILE=/state/mobile_results.json
+      - VPS_OUT_PATH=vps.txt
+      - MOBILE_OUT_PATH=mobile.txt
+      - LEGACY_LIST_PATH=list.txt
+    volumes:
+      # Reuse an external xray binary; avoids +36 MB in the image.
+      - ${XRAY_PATH:-./xray}:/usr/local/bin/xray:ro
+      - ${STATE_DIR:-./state}:/state:ro
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+    deploy:
+      resources:
+        limits:
+          memory: 384M
+          cpus: "1.0"

@@ -1,0 +1,248 @@
+[
+  {
+    "name": "goida1",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/1.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida3",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/3.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida4",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/4.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida5",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/5.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida6",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/6.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida7",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/7.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida8",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/8.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida9",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/9.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida10",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/10.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "goida11",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/11.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida12",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/12.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida13",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/13.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida14",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/14.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida15",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/15.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida16",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/16.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida17",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/17.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida18",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/18.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida19",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/19.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida20",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/20.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida21",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/21.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida22",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/22.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida23",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/23.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "goida24",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/24.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "goida25",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/25.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "goida26",
+    "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/26.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "myappvpn_vless",
+    "url": "https://cdn.jsdelivr.net/gh/indelingDanil/MyAppVPN-subs@output/vless.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "ig_black_mobile",
+    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "ig_white_cidr",
+    "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "ind_mobile",
+    "url": "https://raw.githubusercontent.com/indelingDanil/MyAppVPN-subs/output/mobile.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "ind_reality",
+    "url": "https://raw.githubusercontent.com/indelingDanil/MyAppVPN-subs/output/reality.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "splat_whitelist",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/whitelist.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "splat_only_vless",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/only_vless.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "splat_vless",
+    "url": "https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/vless.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "tg_v2raytun",
+    "url": "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/v2raytun/for-russia.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "ovi_full",
+    "url": "https://raw.githubusercontent.com/OVI-vpn/bs/refs/heads/main/full.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "zieng_lite",
+    "url": "https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_lite.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "zieng_univ",
+    "url": "https://raw.githubusercontent.com/zieng2/wl/refs/heads/main/vless_universal.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "hinde_index",
+    "url": "https://raw.githubusercontent.com/Hinderchik/free-vless/main/docs/index.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "mehrtat_vless",
+    "url": "https://raw.githubusercontent.com/mehrtat/vless-collector/main/vless.txt",
+    "vps": true,
+    "mobile": false
+  },
+  {
+    "name": "slx_white",
+    "url": "https://raw.githubusercontent.com/slxkware/Vless-list/main/White%20Vless.txt",
+    "vps": true,
+    "mobile": true
+  },
+  {
+    "name": "slx_black",
+    "url": "https://raw.githubusercontent.com/slxkware/Vless-list/main/Black%20Vless.txt",
+    "vps": true,
+    "mobile": false
+  }
+]
