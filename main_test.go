@@ -28,11 +28,11 @@ func TestDefaultSources(t *testing.T) {
 	if _, ok := byName["goida2"]; ok {
 		t.Fatal("goida2 must not be enabled")
 	}
-	if g := byName["goida21"]; !g.VPS || g.Mobile {
-		t.Fatalf("goida21 flags = %+v, want VPS-only", g)
+	if g := byName["goida21"]; g.VPS || g.Mobile {
+		t.Fatalf("goida21 flags = %+v, want disabled (low VPS yield)", g)
 	}
-	if g := byName["goida26"]; !g.VPS || !g.Mobile {
-		t.Fatalf("goida26 flags = %+v, want VPS+mobile", g)
+	if g := byName["goida26"]; g.VPS || !g.Mobile {
+		t.Fatalf("goida26 flags = %+v, want mobile-only (low VPS yield)", g)
 	}
 	for _, want := range []string{"githubmirror/1.txt", "MyAppVPN-subs@output/vless.txt", "splatedk-web/vless-splate-configs-country", "TelegaVPN/free-vpn-keys"} {
 		if !strings.Contains(joined, want) {

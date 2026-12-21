@@ -8,7 +8,7 @@
   {
     "name": "goida3",
     "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/3.txt",
-    "vps": true,
+    "vps": false,
     "mobile": false
   },
   {
@@ -74,7 +74,7 @@
   {
     "name": "goida14",
     "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/14.txt",
-    "vps": true,
+    "vps": false,
     "mobile": false
   },
   {
@@ -116,7 +116,7 @@
   {
     "name": "goida21",
     "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/21.txt",
-    "vps": true,
+    "vps": false,
     "mobile": false
   },
   {
@@ -146,7 +146,7 @@
   {
     "name": "goida26",
     "url": "https://raw.githubusercontent.com/aneek0/goida-vpn-configs/main/githubmirror/26.txt",
-    "vps": true,
+    "vps": false,
     "mobile": true
   },
   {
