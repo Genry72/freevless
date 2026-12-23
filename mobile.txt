@@ -1,7 +1,2 @@
 vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%AB%F0%9F%87%AE%20FI%20reality-0290
-vless://e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e@156.9.34.27:7443?security=reality&sni=www.nespresso.com&fp=firefox&pbk=8lVMcx9pDO-yvO1Qb0wEXCqecntCUzrWuD-O8NNp1jY&sid=245653b9#4FreeIran-dc656d1a1b
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?fp=unsafe&host=sg-vless-ws.bypass.id&path=%2F%2Fworryfree&security=none&type=ws#4Nika-1da61eebdb
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?fp=unsafe&host=sg-vless-ws.bypass.id&path=%2F&security=none&type=ws#4Sarina-4122553a8a
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?fp=unsafe&host=sg-vless-ws.bypass.id&security=none&sni=sg-vless-ws.bypass.id&type=ws#4Jadi-fc61bc93f8
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?security=none&type=ws&path=%2F%252Fworryfree&host=sg-vless-ws.bypass.id&packetEncoding=xudp#4Jadi-1eeca3e745
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=%252F%25252Fworryfree&host=sg-vless-ws.bypass.id#4Nika-f3921e3bca
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#Reality%2C%20%D0%AF%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20%5BV.O.I.D%5D
