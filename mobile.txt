@@ -1,1 +1,1 @@
-vless://55fb4769-ff1d-4262-87e0-db263d319699@187.54.49.211:25811?security=none&type=ws&path=%2F04235e8c-cea8-4f16-8934-b704a89b40cb.live238.m3u8&host=www.baidu.com#4Sarina-7d02205048
+vless://a9516e9e-dda7-42d0-8e6d-0ec3f0a514d5@193.111.124.139:443?flow=xtls-rprx-vision&security=reality&sni=media.receptnik.com&fp=firefox&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b#%F0%9F%8C%90%20XX%20%D0%91%D0%A1%20%2350%20%7C%20TCP%20154ms
