@@ -1,1 +1,1 @@
-vless://a9516e9e-dda7-42d0-8e6d-0ec3f0a514d5@193.111.124.139:443?flow=xtls-rprx-vision&security=reality&sni=media.receptnik.com&fp=firefox&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b#%F0%9F%8C%90%20XX%20%D0%91%D0%A1%20%2350%20%7C%20TCP%20154ms
+trojan://qo3H1TMZdq3NyjyB8L5LwvwdaFCvu-2j@78.40.209.171:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%D0%91%D0%A1%20%2334%20%7C%20TCP%20171ms
