@@ -1,3 +1,1 @@
-trojan://9z4LGjpXPJCb40wQ4CTWkaRq4s-S2MWm@78.40.209.171:443?type=grpc&security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&serviceName=ajv&allowInsecure=0#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%D0%91%D0%A1%20%23371%20%7C%20TCP%201235ms
-vless://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?type=ws&path=%252F&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev#4Sarina-37aec2981d
-vless://3021ba56-3ed4-40b4-93a1-d5f4cee3d119@18.239.83.73:443?type=xhttp&security=tls&sni=uk.marzex-special.sbs&fp=chrome&alpn=h3&host=uk.marzex-special.sbs&path=%2F&mode=packet-up#%F0%9F%87%AC%F0%9F%87%A7%20GB%20tls-0203
+vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d23br0fn2cyr09.cloudfront.net&fp=chrome&type=httpupgrade&allowInsecure=0&sni=d23br0fn2cyr09.cloudfront.net#4FreeIran-762cae6099
